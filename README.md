@@ -1,0 +1,1 @@
+# Diagnosticos-de-falhas-com-auxilio-de-ensaios-eletromagneticos-nao-destrutivos-Aspectos-Teoricos
